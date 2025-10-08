@@ -12,7 +12,7 @@ int main() {
     double number;
 
     while (true) {
-        cout << "Wybierz operacje cwelu: 1 = Dodawanie | 2 = Odejmowanie | 3 = Mnozenie | 4 = Dzielenie | 5 = Inne |\n";
+        cout << "Wybierz operacje: 1 = Dodawanie | 2 = Odejmowanie | 3 = Mnozenie | 4 = Dzielenie | 5 = Inne |\n";
         cin >> operation;
         if (operation == 5) {
             cout << "Wybierz operacje: 1 = Potęgowanie | 2 = Pierwiastkowanie\n";
